@@ -1,0 +1,10 @@
+{
+  "name": "achyutam-builder-workspace",
+  "private": true,
+  "scripts": {
+    "install": "npm install --prefix ./achyutam-premium",
+    "dev": "npm --prefix ./achyutam-premium run dev --",
+    "build": "npm --prefix ./achyutam-premium run build --",
+    "preview": "npm --prefix ./achyutam-premium run preview --"
+  }
+}
